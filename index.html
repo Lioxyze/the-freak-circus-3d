@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Freak Circus 3D</title>
+<meta name="description" content="The Freak Circus refait entièrement en 3D : la même histoire, les mêmes personnages, les mêmes voix. Fan game non officiel d'après le jeu de Garula Studio.">
+<meta property="og:title" content="The Freak Circus 3D">
+<meta property="og:description" content="La même histoire, les mêmes personnages, les mêmes voix. Entièrement en 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lioxyze.github.io/the-freak-circus-3d/">
+<meta property="og:image" content="https://lioxyze.github.io/the-freak-circus-3d/img/miniature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="marque" href="#haut">The Freak Circus 3D</a>
+  <nav aria-label="Sections">
+    <a href="#trailer">Trailer</a>
+    <a href="#comparer">2D ou 3D</a>
+    <a href="#troupe">La troupe</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<main id="haut">
+  <section class="affiche">
+    <img class="fond" src="img/hero.jpg" width="1920" height="1080" alt="Pierrot debout devant le guichet du cirque, la nuit, sous un grand chapiteau rouge et noir">
+    <div class="titre">
+      <h1>The Freak Circus passe en 3D</h1>
+      <p>Le cirque, le café, les tentes et toute la troupe ont été reconstruits en trois dimensions. L’histoire, elle, n’a pas bougé d’un mot.</p>
+      <div class="actions">
+        <a class="ticket" href="#trailer">Voir le trailer</a>
+        <a class="lien" href="https://garula.itch.io/the-freak-circus">Jouer au jeu original</a>
+      </div>
+    </div>
+  </section>
+  <div class="toile" aria-hidden="true"></div>
+
+  <section class="bande" id="trailer">
+    <video controls preload="none" poster="img/miniature.jpg" width="1920" height="1080">
+      <source src="trailer.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section class="bande" id="comparer">
+    <div class="tete">
+      <h2>Tirez le rideau</h2>
+      <p>À gauche, le décor dessiné du jeu original. À droite, le même endroit en 3D.</p>
+    </div>
+    <div class="onglets" role="group" aria-label="Choisir un lieu">
+      <button type="button" data-lieu="circo" aria-pressed="true">Le cirque</button>
+      <button type="button" data-lieu="cafe" aria-pressed="false">Le café</button>
+    </div>
+    <div class="rideau" id="rideau">
+      <img id="apres" src="img/circo-3d.jpg" width="1600" height="900" alt="Le cirque en 3D">
+      <img id="avant" src="img/circo-2d.jpg" width="1600" height="900" alt="Le cirque dessiné du jeu original">
+      <span class="etiquette g">2D</span><span class="etiquette d">3D</span>
+      <span class="corde" aria-hidden="true"></span>
+      <input id="curseur" type="range" min="0" max="100" value="50" aria-label="Position du rideau entre la version 2D et la version 3D">
+    </div>
+  </section>
+
+  <section class="bande" id="troupe">
+    <h2>La troupe</h2>
+    <ul class="troupe" id="liste"></ul>
+  </section>
+
+  <section class="bande nuit" id="questions">
+    <div class="deux">
+      <div>
+        <h2>Ce qui ne change pas</h2>
+        <ul class="points">
+          <li>L’histoire, les dialogues et tous les choix des épisodes 1 et 2</li>
+          <li>Les voix, les musiques et les bruitages</li>
+          <li>Le style des personnages, repris d’après les dessins</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ce qui est nouveau</h2>
+        <ul class="points">
+          <li>Des décors et des personnages en 3D, animés et éclairés</li>
+          <li>Des objets à regarder de près et des lieux où cliquer directement dans le décor</li>
+          <li>Une ambiance plus effrayante : lumières qui faiblissent, visages qui sortent du noir</li>
+          <li>Une traduction française</li>
+        </ul>
+      </div>
+    </div>
+    <h2>Questions</h2>
+    <details open><summary>Est-ce un jeu officiel ?</summary><p>Non. C’est un fan game, réalisé par Lioxyze d’après The Freak Circus de Garula Studio (Neko Bueno). L’univers, l’histoire et les personnages appartiennent à leur auteur.</p></details>
+    <details><summary>Où le télécharger ?</summary><p>Nulle part pour l’instant. La version 3D ne sera proposée au public qu’avec l’accord de l’auteur. En attendant, le jeu original est disponible sur <a href="https://garula.itch.io/the-freak-circus">sa page officielle</a> : c’est le meilleur moyen de le soutenir.</p></details>
+    <details><summary>Est-ce pour tout le monde ?</summary><p>Non. C’est un jeu d’horreur : sang, enlèvement, obsession et images dérangeantes. Il s’adresse à un public adulte.</p></details>
+  </section>
+</main>
+
+<footer>
+  <p>Fan game non officiel par <a href="https://github.com/Lioxyze">Lioxyze</a>. The Freak Circus est une création de Neko Bueno et Garula Studio, qui en gardent tous les droits.</p>
+  <a class="ticket" href="https://garula.itch.io/the-freak-circus">Soutenir le jeu original</a>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -8,4 +8,12 @@ Ce projet est un **fan game non officiel**. The Freak Circus est une création d
 
 Ce dépôt contient seulement le site. La version 3D n'est pas proposée au téléchargement.
 
-La police Hina Mincho est distribuée sous licence SIL Open Font License 1.1.
+## Modifier le site
+
+Aucune installation : `index.html`, `style.css`, `script.js` et `i18n.js`.
+
+- **Liens** : en haut de `script.js`, l'objet `LINKS` (Discord, YouTube, téléchargement). Un lien vide est caché ou affiché « Bientôt ».
+- **Textes** : l'anglais est dans `index.html` (attributs `data-t`), les sept autres langues dans `i18n.js`. `?lang=fr` force une langue.
+- **Vidéos** : `trailer.mp4` (affiche : `img/miniature.jpg`) et `img/hero-loop.mp4`, la boucle muette de l'ouverture. Sans elle, `img/hero.jpg` s'affiche.
+
+Polices Google Fonts, sous licence SIL Open Font License 1.1 : Alumni Sans, Onest, Dela Gothic One, Noto Serif et Noto Sans (japonais, chinois).

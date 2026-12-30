@@ -1,107 +1,212 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Freak Circus 3D</title>
-<meta name="description" content="The Freak Circus refait entièrement en 3D : la même histoire, les mêmes personnages, les mêmes voix. Fan game non officiel d'après le jeu de Garula Studio.">
+<title data-t="title">The Freak Circus 3D: the horror visual novel, rebuilt in 3D</title>
+<meta name="description" data-t="desc" data-a="content" content="The Freak Circus rebuilt entirely in 3D: the same story, the same characters, the same voices, in a circus you can look around. Unofficial fan game.">
+<meta name="theme-color" content="#0d0407">
 <meta property="og:title" content="The Freak Circus 3D">
-<meta property="og:description" content="La même histoire, les mêmes personnages, les mêmes voix. Entièrement en 3D.">
+<meta property="og:description" content="Same story, same characters, same voices. Now entirely in 3D.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lioxyze.github.io/the-freak-circus-3d/">
 <meta property="og:image" content="https://lioxyze.github.io/the-freak-circus-3d/img/miniature.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="x-default" href="https://lioxyze.github.io/the-freak-circus-3d/">
+<link rel="alternate" hreflang="en" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=en">
+<link rel="alternate" hreflang="fr" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=fr">
+<link rel="alternate" hreflang="es" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=es">
+<link rel="alternate" hreflang="pt" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=pt">
+<link rel="alternate" hreflang="it" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=it">
+<link rel="alternate" hreflang="ru" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=ru">
+<link rel="alternate" hreflang="ja" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=ja">
+<link rel="alternate" hreflang="zh-Hans" href="https://lioxyze.github.io/the-freak-circus-3d/?lang=zh">
 <link rel="icon" href="img/icone.png">
+<link rel="preload" as="image" href="img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800&family=Onest:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&text=%E6%97%A5%E6%9C%AC%E8%AA%9E%E4%B8%AD%E6%96%87&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <a class="marque" href="#haut">The Freak Circus 3D</a>
-  <nav aria-label="Sections">
-    <a href="#trailer">Trailer</a>
-    <a href="#comparer">2D ou 3D</a>
-    <a href="#troupe">La troupe</a>
-    <a href="#questions">Questions</a>
+<a class="skip" href="#top" data-t="skip">Skip to content</a>
+
+<header id="bar">
+  <a class="mark" href="#top">The Freak Circus <b>3D</b></a>
+  <nav aria-label="Sections" data-t="navLabel" data-a="aria-label">
+    <a href="#places" data-t="navPlaces">The places</a>
+    <a href="#troupe" data-t="navTroupe">The troupe</a>
+    <a href="#compare" data-t="navCompare">2D / 3D</a>
+    <a href="#languages" data-t="navLangs">Languages</a>
+    <a href="#faq" data-t="navFaq">Questions</a>
   </nav>
+  <details class="lang" id="lang">
+    <summary><span class="sr" data-t="langLabel">Site language</span> <span id="lang-now">English</span></summary>
+    <ul>
+      <li><a href="?lang=fr" data-lang="fr" lang="fr">Français</a></li>
+      <li><a href="?lang=en" data-lang="en" lang="en" aria-current="true">English</a></li>
+      <li><a href="?lang=es" data-lang="es" lang="es">Español</a></li>
+      <li><a href="?lang=pt" data-lang="pt" lang="pt-BR">Português</a></li>
+      <li><a href="?lang=it" data-lang="it" lang="it">Italiano</a></li>
+      <li><a href="?lang=ru" data-lang="ru" lang="ru">Русский</a></li>
+      <li><a href="?lang=ja" data-lang="ja" lang="ja">日本語</a></li>
+      <li><a href="?lang=zh" data-lang="zh" lang="zh-Hans">简体中文</a></li>
+    </ul>
+  </details>
 </header>
 
-<main id="haut">
-  <section class="affiche">
-    <img class="fond" src="img/hero.jpg" width="1920" height="1080" alt="Pierrot debout devant le guichet du cirque, la nuit, sous un grand chapiteau rouge et noir">
-    <div class="titre">
-      <h1>The Freak Circus passe en 3D</h1>
-      <p>Le cirque, le café, les tentes et toute la troupe ont été reconstruits en trois dimensions. L’histoire, elle, n’a pas bougé d’un mot.</p>
-      <div class="actions">
-        <a class="ticket" href="#trailer">Voir le trailer</a>
-        <a class="lien" href="https://garula.itch.io/the-freak-circus">Jouer au jeu original</a>
-      </div>
+<main id="top">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <img src="img/hero.jpg" width="1920" height="1080" alt="" fetchpriority="high">
+      <video id="loop" muted loop playsinline preload="none" data-src="img/hero-loop.mp4" tabindex="-1"></video>
     </div>
-  </section>
-  <div class="toile" aria-hidden="true"></div>
-
-  <section class="bande" id="trailer">
-    <video controls preload="none" poster="img/miniature.jpg" width="1920" height="1080">
-      <source src="trailer.mp4" type="video/mp4">
-    </video>
+    <div class="hero-in">
+      <h1><img src="img/logo.webp" width="1000" height="705" alt="The Freak Circus"> <span data-t="heroLine">The whole circus, now in 3D</span></h1>
+      <a class="sign" id="play" href="trailer.mp4"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg><span data-t="watch">Watch the trailer</span></span></a>
+    </div>
+    <button class="motion" id="motion" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-pause" d="M4 3h4v14H4zM12 3h4v14h-4z"/><path class="i-play" d="M4 2l14 8-14 8z"/></svg><span class="sr" data-t="motion">Pause or resume the background video</span></button>
   </section>
 
-  <section class="bande" id="comparer">
-    <div class="tete">
-      <h2>Tirez le rideau</h2>
-      <p>À gauche, le décor dessiné du jeu original. À droite, le même endroit en 3D.</p>
-    </div>
-    <div class="onglets" role="group" aria-label="Choisir un lieu">
-      <button type="button" data-lieu="circo" aria-pressed="true">Le cirque</button>
-      <button type="button" data-lieu="cafe" aria-pressed="false">Le café</button>
-    </div>
-    <div class="rideau" id="rideau">
-      <img id="apres" src="img/circo-3d.jpg" width="1600" height="900" alt="Le cirque en 3D">
-      <img id="avant" src="img/circo-2d.jpg" width="1600" height="900" alt="Le cirque dessiné du jeu original">
-      <span class="etiquette g">2D</span><span class="etiquette d">3D</span>
-      <span class="corde" aria-hidden="true"></span>
-      <input id="curseur" type="range" min="0" max="100" value="50" aria-label="Position du rideau entre la version 2D et la version 3D">
-    </div>
-  </section>
-
-  <section class="bande" id="troupe">
-    <h2>La troupe</h2>
-    <ul class="troupe" id="liste"></ul>
-  </section>
-
-  <section class="bande nuit" id="questions">
-    <div class="deux">
+  <section class="statement">
+    <h2><span data-t="st1">Same story.</span> <span data-t="st2">Same voices.</span> <span data-t="st3">This time, you are standing in it.</span></h2>
+    <div class="ledger">
       <div>
-        <h2>Ce qui ne change pas</h2>
-        <ul class="points">
-          <li>L’histoire, les dialogues et tous les choix des épisodes 1 et 2</li>
-          <li>Les voix, les musiques et les bruitages</li>
-          <li>Le style des personnages, repris d’après les dessins</li>
+        <h3 data-t="keepT">What hasn’t changed</h3>
+        <ul>
+          <li data-t="keep1">The story, the dialogue and every choice in episodes 1 and 2</li>
+          <li data-t="keep2">The voices, the music and the sound effects</li>
+          <li data-t="keep3">The look of the characters, modelled on the original drawings</li>
         </ul>
       </div>
       <div>
-        <h2>Ce qui est nouveau</h2>
-        <ul class="points">
-          <li>Des décors et des personnages en 3D, animés et éclairés</li>
-          <li>Des objets à regarder de près et des lieux où cliquer directement dans le décor</li>
-          <li>Une ambiance plus effrayante : lumières qui faiblissent, visages qui sortent du noir</li>
-          <li>Une traduction française</li>
+        <h3 data-t="newT">What’s new</h3>
+        <ul>
+          <li data-t="new1">Real-time 3D places and animated 3D characters, under all-new lighting</li>
+          <li data-t="new2">Objects to examine up close, and spots to click directly in the world</li>
+          <li data-t="new3">A scarier atmosphere: lights that falter, faces that come out of the dark</li>
+          <li data-t="new4">A French translation</li>
         </ul>
       </div>
     </div>
-    <h2>Questions</h2>
-    <details open><summary>Est-ce un jeu officiel ?</summary><p>Non. C’est un fan game, réalisé par Lioxyze d’après The Freak Circus de Garula Studio (Neko Bueno). L’univers, l’histoire et les personnages appartiennent à leur auteur.</p></details>
-    <details><summary>Où le télécharger ?</summary><p>Nulle part pour l’instant. La version 3D ne sera proposée au public qu’avec l’accord de l’auteur. En attendant, le jeu original est disponible sur <a href="https://garula.itch.io/the-freak-circus">sa page officielle</a> : c’est le meilleur moyen de le soutenir.</p></details>
-    <details><summary>Est-ce pour tout le monde ?</summary><p>Non. C’est un jeu d’horreur : sang, enlèvement, obsession et images dérangeantes. Il s’adresse à un public adulte.</p></details>
+  </section>
+
+  <section class="places" id="places">
+    <div class="pin">
+      <div class="reel" id="reel">
+      <div class="places-title">
+        <h2 data-t="plT">Come on in</h2>
+        <p data-t="plP">Every place in the story has been rebuilt in 3D. A few stops along the way, captured in the game.</p>
+      </div>
+      <div class="track" id="track" tabindex="0" role="region" aria-label="The places" data-t="navPlaces" data-a="aria-label">
+        <figure><div><img src="img/lieu-chapiteau.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p1">The big top</b> <span data-t="p1d">Every bulb is lit. They were expecting you.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-stands.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p2">The stalls</b> <span data-t="p2d">Candy apples, popcorn, and nobody behind the counter.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-guichet.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p3">The ticket booth</b> <span data-t="p3d">One ticket, one guest, one show.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-scene.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p4">The purple stage</b> <span data-t="p4d">The puppets already know their parts.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-miroirs.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p5">The mirror tent</b> <span data-t="p5d">Not every reflection is yours.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-atelier.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p6">The workshop</b> <span data-t="p6d">Only the Doctor decides when the appointment is over.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-cages.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p7">The cages</b> <span data-t="p7d">You may look. Keep your hands to yourself.</span></figcaption></figure>
+        <figure><div><img src="img/lieu-chambre.webp" width="1600" height="669" alt=""></div><figcaption><b data-t="p8">Your bedroom</b> <span data-t="p8d">You did lock the door, didn’t you?</span></figcaption></figure>
+      </div>
+      </div>
+      <div class="gauge" aria-hidden="true"><i id="gauge"></i></div>
+    </div>
+  </section>
+
+  <section class="troupe" id="troupe">
+    <h2 data-t="trT">They all know your name</h2>
+    <ul id="cast">
+      <li class="open" style="--c:#ff3b46;--at:50%"><img src="img/pierrot.webp" width="1200" height="1091" alt="" loading="lazy">
+        <h3><button type="button" aria-expanded="true" data-t="c1">Pierrot</button></h3><p data-t="c1d">The clown in red and black. Very polite, very tender, and far too attached to you.</p></li>
+      <li style="--c:#35d67a;--at:50%"><img src="img/arlequin.webp" width="1200" height="1091" alt="" loading="lazy">
+        <h3><button type="button" aria-expanded="false" data-t="c2">Harlequin</button></h3><p data-t="c2d">The prankster in green. He tells the story of the monsters, and loves to provoke Pierrot.</p></li>
+      <li style="--c:#b06bff;--at:50%"><img src="img/jester.webp" width="1200" height="1091" alt="" loading="lazy">
+        <h3><button type="button" aria-expanded="false" data-t="c3">Jester</button></h3><p data-t="c3d">Master of the purple stage. The tales told behind those curtains will chill you to the bone.</p></li>
+      <li style="--c:#48d5e0;--at:50%"><img src="img/docteur.webp" width="1200" height="1091" alt="" loading="lazy">
+        <h3><button type="button" aria-expanded="false" data-t="c4">The Doctor</button></h3><p data-t="c4d">A cloak, a beaked mask, two pale eyes, and a workshop full of dolls.</p></li>
+      <li style="--c:#ffb347;--at:50%"><img src="img/poinconneur.webp" width="1200" height="1091" alt="" loading="lazy">
+        <h3><button type="button" aria-expanded="false" data-t="c5">The Ticket Taker</button></h3><p data-t="c5d">Checks every ticket and guards the tent of mirrors.</p></li>
+    </ul>
+  </section>
+
+  <section class="compare" id="compare">
+    <div class="compare-head">
+      <h2 data-t="cmT">Pull back the curtain</h2>
+      <p data-t="cmP">On the left, the original game’s drawn background. On the right, the same place in 3D.</p>
+      <div class="tabs" role="group" aria-label="Choose a place" data-t="cmPick" data-a="aria-label">
+        <button type="button" data-place="circo" aria-pressed="true" data-t="cmA">The circus</button>
+        <button type="button" data-place="cafe" aria-pressed="false" data-t="cmB">The café</button>
+      </div>
+    </div>
+    <div class="curtain" id="curtain">
+      <div data-pair="circo">
+        <img src="img/circo-3d.jpg" width="1600" height="900" loading="lazy" alt="The circus in 3D" data-t="altC3" data-a="alt">
+        <img class="old" src="img/circo-2d.jpg" width="1600" height="900" loading="lazy" alt="The circus as drawn in the original game" data-t="altC2" data-a="alt">
+      </div>
+      <div data-pair="cafe" hidden>
+        <img src="img/cafe-3d.jpg" width="1600" height="900" loading="lazy" alt="The café in 3D" data-t="altB3" data-a="alt">
+        <img class="old" src="img/cafe-2d.jpg" width="1600" height="900" loading="lazy" alt="The café as drawn in the original game" data-t="altB2" data-a="alt">
+      </div>
+      <span class="tag l">2D</span><span class="tag r">3D</span>
+      <span class="rope" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 5l-7 7 7 7zM15 5l7 7-7 7z"/></svg></span>
+      <input id="slider" type="range" min="0" max="100" value="50" aria-label="Curtain position between the 2D and 3D versions" data-t="cmSlider" data-a="aria-label">
+    </div>
+  </section>
+
+  <section class="tongues" id="languages">
+    <div class="tongues-head">
+      <h2 data-t="lgT">Six languages under the big top</h2>
+      <p data-t="lgP">The five translations of the original game are all here. This version adds a sixth: French.</p>
+    </div>
+    <ul>
+      <li class="fresh"><span lang="fr">Français</span> <em data-t="lgNew">New: translated for this version</em></li>
+      <li><span lang="en">English</span></li>
+      <li><span lang="pt-BR">Português</span></li>
+      <li><span lang="it">Italiano</span></li>
+      <li><span lang="ja">日本語</span></li>
+      <li><span lang="zh-Hans">中文</span></li>
+    </ul>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2 data-t="fqT">Before you step inside</h2>
+    <div>
+      <details name="faq" open><summary data-t="q1">Is this an official game?</summary><p data-t="a1">No. It is an unofficial fan game made by Lioxyze. The Freak Circus is a creation of Neko Bueno and Garula Studio, who keep all rights to its world, story and characters.</p></details>
+      <details name="faq" id="faq-download"><summary data-t="q2">Where can I download it?</summary><p data-t="a2">Nowhere yet. The 3D version will only be offered with the author’s permission. Until then, you can play the original on <a href="https://garula.itch.io/the-freak-circus">its official page</a>, which is also the best way to support it.</p></details>
+      <details name="faq"><summary data-t="q3">Is the whole story there?</summary><p data-t="a3">Yes: episodes 1 and 2, with the same dialogue, the same choices and the same voices as the 2D game.</p></details>
+      <details name="faq"><summary data-t="q4">Which languages can I play in?</summary><p data-t="a4">The game’s text is available in French, English, Portuguese, Italian, Japanese and Chinese. This website speaks two more, Spanish and Russian, but the game does not. Other languages could follow, though nothing is promised.</p></details>
+      <details name="faq"><summary data-t="q5">Is it for everyone?</summary><p data-t="a5">No. It is a horror game for an adult audience, with blood, kidnapping and disturbing images.</p></details>
+    </div>
+  </section>
+
+  <section class="last">
+    <img src="img/final.webp" width="1920" height="1080" alt="" loading="lazy">
+    <div>
+      <h2 data-t="enT">One ticket. No way out.</h2>
+      <p data-t="enP">It all began with the original game. Play it, and support the people who imagined this circus.</p>
+      <div class="ways">
+        <a class="sign" href="https://garula.itch.io/the-freak-circus"><span data-t="orig">Play the original game</span></a>
+        <a class="plain" data-link="discord" hidden><span data-t="discord">Join the Discord</span></a>
+        <a class="plain" data-link="download" aria-disabled="true"><span data-t="dl">Download</span> <em data-t="soon">Coming soon</em></a>
+      </div>
+    </div>
   </section>
 </main>
 
 <footer>
-  <p>Fan game non officiel par <a href="https://github.com/Lioxyze">Lioxyze</a>. The Freak Circus est une création de Neko Bueno et Garula Studio, qui en gardent tous les droits.</p>
-  <a class="ticket" href="https://garula.itch.io/the-freak-circus">Soutenir le jeu original</a>
+  <p data-t="foot">Unofficial fan game by <a href="https://github.com/Lioxyze">Lioxyze</a>. The Freak Circus is a creation of Neko Bueno and Garula Studio, who keep all rights.</p>
+  <a class="up" href="#top" data-t="up">Back to top</a>
 </footer>
+
+<dialog id="player" aria-label="Trailer" data-t="trailer" data-a="aria-label">
+  <div id="screen"></div>
+  <button type="button" id="close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 3l14 14M17 3L3 17"/></svg><span class="sr" data-t="close">Close the trailer</span></button>
+</dialog>
+<div class="glow" id="glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<script src="i18n.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

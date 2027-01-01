@@ -90,7 +90,7 @@ $("#play").addEventListener("click", (e) => {
     media.title = player.getAttribute("aria-label");
   } else {
     media = document.createElement("video");
-    Object.assign(media, { src: "trailer.mp4", poster: "img/miniature.jpg", controls: true, autoplay: true, playsInline: true });
+    Object.assign(media, { src: "trailer.mp4?v=2", poster: "img/miniature.jpg?v=2", controls: true, autoplay: true, playsInline: true });
   }
   $("#screen").replaceChildren(media);
   loop.pause();

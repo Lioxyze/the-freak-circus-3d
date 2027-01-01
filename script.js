@@ -2,7 +2,7 @@
 // discord  : vide = bouton caché.
 // youtube  : vide = le lecteur utilise trailer.mp4. Sinon, l'adresse de la vidéo YouTube.
 // download : vide = bouton désactivé « Bientôt ». Sinon, vrai lien, et la question « Où le télécharger ? » disparaît.
-const LINKS = { discord: "https://discord.gg/X7NYfQdmn", youtube: "", download: "" };
+const LINKS = { discord: "https://discord.gg/X7NYfQdmn", youtube: "https://youtu.be/hBiDLVZHlAs", download: "" };
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
@@ -86,6 +86,7 @@ $("#play").addEventListener("click", (e) => {
     media = document.createElement("iframe");
     media.src = `https://www.youtube-nocookie.com/embed/${youtubeId}?autoplay=1&rel=0`;
     media.allow = "autoplay; fullscreen; encrypted-media";
+    media.referrerPolicy = "strict-origin-when-cross-origin";
     media.allowFullscreen = true;
     media.title = player.getAttribute("aria-label");
   } else {
